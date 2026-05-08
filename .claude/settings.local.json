@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Remove-Item -Recurse -Force . -ErrorAction SilentlyContinue)",
+      "Bash(npm init *)",
+      "Bash(npm install *)",
+      "Bash(npx tailwindcss *)",
+      "Bash(echo 'import React from 'react'\\\\nexport default function App\\(\\) { return <div>App loading...</div></div>')"
+    ]
+  }
+}
